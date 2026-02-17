@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Consent - Kumbh Mela QR System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="/css/consent.css" rel="stylesheet">
+</head>
+<body data-uid="<%= aadhaarData.uid %>">
+  <div class="card">
+    <h2>Consent Form</h2>
+    <p>Please give consent for event tracking</p>
+
+    <div>
+      <p><strong>Name:</strong> <span id="consentName"><%= aadhaarData.name %></span></p>
+      <p><strong>DOB:</strong> <span id="consentDob"><%= aadhaarData.dob %></span></p>
+      <p><strong>UID:</strong> <%= aadhaarData.uid %></p>
+    </div>
+
+    <div class="form-check mt-3">
+      <input type="checkbox" id="consentCheck" class="form-check-input">
+      <label for="consentCheck" class="form-check-label">I give consent</label>
+    </div>
+
+    <button id="btnGenerateToken" class="btn-custom">Generate Wristband QR</button>
+
+    <div id="tokenContainer"></div>
+  </div>
+
+<script src="/js/consent.js" defer></script>
+</body>
+</html>

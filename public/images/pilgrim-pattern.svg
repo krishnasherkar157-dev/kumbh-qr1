@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" fill="none">
+  <rect width="280" height="280" fill="none"/>
+  <g opacity="0.08" stroke="#0d6efd" stroke-width="2">
+    <circle cx="40" cy="40" r="14"/>
+    <path d="M36 40h8M40 36v8"/>
+    <path d="M110 30c10 0 18 8 18 18s-8 18-18 18-18-8-18-18 8-18 18-18z"/>
+    <path d="M190 34l18 18-18 18-18-18 18-18z"/>
+    <path d="M250 40h20M260 30v20"/>
+    <circle cx="70" cy="120" r="10"/>
+    <rect x="120" y="110" width="22" height="22" rx="6"/>
+    <path d="M186 110h28v22h-28z"/>
+    <circle cx="240" cy="120" r="12"/>
+    <path d="M30 190h22v22H30z"/>
+    <path d="M100 190h22v22h-22z"/>
+    <path d="M170 190h22v22h-22z"/>
+    <path d="M240 190h22v22h-22z"/>
+  </g>
+</svg>
+

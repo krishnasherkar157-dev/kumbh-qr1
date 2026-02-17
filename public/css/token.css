@@ -1,0 +1,83 @@
+:root { 
+  --primary:#0d6efd; 
+  --accent:#ff6f61; 
+  --card:rgba(255,255,255,.6); 
+  --border:rgba(255,255,255,.4); 
+}
+
+body {
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%), url('/images/pilgrim-pattern.svg');
+  background-size: cover, 280px 280px; 
+  background-repeat: no-repeat, repeat; 
+  background-attachment: fixed;
+  font-family: 'Poppins','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  border-radius: 22px;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 30px;
+  width: 480px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.token-code {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 16px 0;
+}
+
+.qr-box {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  display: inline-block;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  margin: 22px 0;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float { 
+  0%,100%{ transform: translateY(0);} 
+  50%{ transform: translateY(-6px);} 
+}
+
+.btn-home {
+  background: var(--accent);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 999px;
+  transition: transform .15s ease, filter .15s ease;
+  text-decoration: none;
+}
+
+.btn-home:hover { 
+  filter: brightness(.98); 
+}
+
+.btn-home:active { 
+  transform: translateY(1px) scale(.99); 
+}
+
+/* Print styles: only print the QR content cleanly */
+@media print {
+  body { background: white !important; padding: 0; }
+  .card { box-shadow: none; width: 320px; padding: 0; border: none; background: white; }
+  .btn-home, .text-muted, h2 { display: none !important; }
+  .token-code { font-size: 14px; margin: 6px 0; color: #000; }
+  .qr-box { box-shadow: none; padding: 0; margin: 0; animation: none; }
+  img { width: 280px; height: auto; }
+}
+
